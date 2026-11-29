@@ -25,3 +25,11 @@ We love the J's
 | Monday | 3:00 PM |
 | Wednesday | 4:00 PM |
 | Friday | 3:30 PM |
+
+## Table of Contents
+
+- [About](#about)
+- [Members](#members)
+- [Learning Goals](#learning-goals)
+- [Tools We Use](#tools-we-use)
+- [Meeting Schedule](#meeting-schedule)
