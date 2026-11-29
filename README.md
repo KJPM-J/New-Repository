@@ -1,7 +1,8 @@
 # Team JJ
 
 ## About Us
-We are Grade 9 students working under our comsci instructor
+We are Grade 9 students working together on a computer science activity. We are also working under our computer science instructor.
+
 ## Team Members
 
 | Jaiden | KJPM-J |Person A | !
