@@ -1,7 +1,7 @@
 # Team JJ
 
 ## About Us
-We are Grade 9 students working together on a computer science activity.
+We are Grade 9 students working together on a comsci activity
 
 ## Team Members
 
