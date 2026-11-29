@@ -17,3 +17,11 @@ We love the J's
 - GitHub
 - Visual Studio Code
 - Google Docs
+
+## Meeting Schedule
+
+| Day | Time |
+|---|---|
+| Monday | 3:00 PM |
+| Wednesday | 4:00 PM |
+| Friday | 3:30 PM |
