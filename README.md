@@ -11,3 +11,9 @@ We are Grade 9 students working together on a computer science activity. We are 
 
 ## Team Motto
 We love the J's
+
+## Tools We Use
+
+- GitHub
+- Visual Studio Code
+- Google Docs
