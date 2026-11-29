@@ -11,3 +11,8 @@ We are Grade 9 students working together on a computer science activity. We are 
 
 ## Team Motto
 We love the J's
+
+## Meeting Schedule
+
+| Day | Time |
+|---|---|
