@@ -1,7 +1,7 @@
 # Team JJ
 
 ## About Us
-We are Jaiden and Jillian we are JJ!
+We are Grade 9 students working together on a computer science activity.
 
 ## Team Members
 
